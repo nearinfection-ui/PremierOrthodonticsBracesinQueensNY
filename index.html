@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Braces Orthodontics Queens | Best Orthodontist Near Me in Elmhurst NY</title>
+    <meta name="description" content="Expert orthodontic services in Queens. Braces Orthodontics Queens specializes in metal, ceramic, clear, and invisible braces for adults & children. Call 347-321-9599.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: #2C2C2C;
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: #F4F9F9;
+        }
+        /* Header Styles */
+        header {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, #F4F9F9 0%, #FFFFFF 100%);
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 20px rgba(15, 118, 110, 0.15);
+            z-index: 1000;
+            border-bottom: 2px solid #D4AF87;
+        }
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .logo {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            border: 2px solid #D4AF87;
+            object-fit: cover;
+            background: #FFFFFF;
+        }
+        .brand-name {
+            color: #0F766E;
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+        .header-buttons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+        .btn-header {
+            padding: 0.8rem 1.8rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Arial', sans-serif;
+        }
+        .btn-phone {
+            background: linear-gradient(135deg, #D4AF87 0%, #C9A961 100%);
+            color: #2C2C2C;
+            box-shadow: 0 4px 15px rgba(212, 175, 135, 0.4);
+        }
+        .btn-phone:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(212, 175, 135, 0.6);
+        }
+        .btn-website {
+            background: transparent;
+            color: #0F766E;
+            border: 2px solid #0F766E;
+        }
+        .btn-website:hover {
+            background: #0F766E;
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, #0F766E 0%, #0D635C 50%, #0A4F49 100%);
+            padding: 8rem 2rem 6rem;
+            text-align: center;
+            overflow: hidden;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            color: #FAF7F2;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
+        }
+        .hero-subheading {
+            font-size: 1.5rem;
+            color: #D4AF87;
+            margin-bottom: 3rem;
+            font-weight: 300;
+            font-family: 'Arial', sans-serif;
+        }
+        .hero-cta {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn-hero {
+            padding: 1.2rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Arial', sans-serif;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #D4AF87 0%, #C9A961 100%);
+            color: #2C2C2C;
+            box-shadow: 0 6px 25px rgba(212, 175, 135, 0.5);
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 35px rgba(212, 175, 135, 0.7);
+        }
+        .btn-secondary {
+            background: transparent;
+            color: #D4AF87;
+            border: 2px solid #D4AF87;
+        }
+        .btn-secondary:hover {
+            background: rgba(212, 175, 135, 0.2);
+            transform: translateY(-3px);
+        }
+        /* Section Styles */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .section-title {
+            font-size: 2.8rem;
+            color: #0F766E;
+            text-align: center;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: #0D635C;
+            text-align: center;
+            margin-bottom: 4rem;
+            font-family: 'Arial', sans-serif;
+            font-weight: 300;
+        }
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #2C2C2C;
+            font-family: 'Arial', sans-serif;
+        }
+        .about-text p {
+            margin-bottom: 1.5rem;
+        }
+        .about-text a {
+            color: #0F766E;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        .about-text a:hover {
+            color: #D4AF87;
+        }
+        .about-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        .about-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(15, 118, 110, 0.2);
+        }
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: #FFFFFF;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(15, 118, 110, 0.05);
+            transition: all 0.4s ease;
+            border: 1px solid rgba(212, 175, 135, 0.2);
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 45px rgba(15, 118, 110, 0.15);
+            border-color: #D4AF87;
+        }
+        .service-card h3 {
+            font-size: 1.6rem;
+            color: #0F766E;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        .service-card p {
+            font-size: 1rem;
+            color: #2C2C2C;
+            line-height: 1.7;
+            font-family: 'Arial', sans-serif;
+        }
+        /* Blog Section */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3.5rem;
+            margin-top: 3rem;
+        }
+        .blog-article {
+            background: #FFFFFF;
+            padding: 3.5rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(15, 118, 110, 0.06);
+            border-left: 6px solid #D4AF87;
+        }
+        .blog-article h3 {
+            font-size: 2rem;
+            color: #0F766E;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+        .blog-article p {
+            font-size: 1.05rem;
+            color: #333333;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-family: 'Arial', sans-serif;
+        }
+        .blog-article a {
+            color: #0F766E;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .blog-article a:hover {
+            text-decoration: underline;
+        }
+        
+        /* FAQ Section (Clickable Accordion) */
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            background: #FFFFFF;
+            margin-bottom: 1.5rem;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(15, 118, 110, 0.05);
+        }
+        .faq-question {
+            background: linear-gradient(135deg, #0F766E 0%, #0D635C 100%);
+            color: #FAF7F2;
+            padding: 1.5rem 2rem;
+            cursor: pointer;
+            font-size: 1.3rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+        .faq-question:hover {
+            background: linear-gradient(135deg, #0D635C 0%, #0F766E 100%);
+        }
+        .faq-question::after {
+            content: '+';
+            font-size: 2rem;
+            color: #D4AF87;
+            transition: transform 0.3s ease;
+        }
+        .faq-question.active::after {
+            transform: rotate(45deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease, opacity 0.4s ease;
+            padding: 0 2rem;
+            font-family: 'Arial', sans-serif;
+            opacity: 0;
+        }
+        .faq-answer.active {
+            max-height: 300px;
+            padding: 1.5rem 2rem;
+            opacity: 1;
+            border-top: 1px solid #F4F9F9;
+        }
+        .faq-answer p {
+            color: #2C2C2C;
+            line-height: 1.7;
+        }
+
+        /* Location Section */
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(15, 118, 110, 0.15);
+            height: 500px;
+            width: 100%;
+            margin-top: 2rem;
+        }
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #1A2E2C 0%, #111E1D 100%);
+            color: #FAF7F2;
+            padding: 4rem 2rem 2rem;
+        }
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: #D4AF87;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        .footer-section p, .footer-section a {
+            color: #FAF7F2;
+            text-decoration: none;
+            line-height: 2;
+            font-family: 'Arial', sans-serif;
+            display: block;
+            margin: 0.5rem 0;
+        }
+        .footer-section a:hover {
+            color: #D4AF87;
+        }
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(212, 175, 135, 0.2);
+            color: #D4AF87;
+            font-family: 'Arial', sans-serif;
+            font-size: 0.95rem;
+        }
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .about-content { grid-template-columns: 1fr; }
+            .services-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .header-content { flex-direction: column; text-align: center; }
+            .hero-cta { flex-direction: column; }
+            .about-images { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <!-- LOGO IMAGE: src="" ke andar aap apni real image ka URL lagayein -->
+                <img src="https://s.floomby.com/uploads/s/060726/dPrXsFIV.jpg?download=1&name=Screenshot-06-07-2026%2003:14:03.jpg" alt="Braces Orthodontics Queens Logo" class="logo">
+                <div class="brand-name">Braces Orthodontics Queens</div>
+            </div>
+            <div class="header-buttons">
+                <a href="tel:347-321-9599" class="btn-header btn-phone">Call: 347-321-9599</a>
+                <a href="https://www.mydowntownbrace.com" target="_blank" class="btn-header btn-website">Visit Website</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Premier <strong>Orthodontics & Braces</strong> in Queens, NY</h1>
+            <p class="hero-subheading">Beautiful, Healthy Smiles for Adults & Children | Custom Treatment Plans</p>
+            <div class="hero-cta">
+                <a href="tel:347-321-9599" class="btn-hero btn-primary">Book Appointment</a>
+                <a href="#services" class="btn-hero btn-secondary">Our Braces Types</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Braces Orthodontics Queens</h2>
+        <p class="section-subtitle">Comprehensive Orthodontic Treatment for All Ages</p>
+        <div class="about-content">
+            <div class="about-text">
+                <p>At <a href="https://www.mydowntownbrace.com" target="_blank"><strong>Braces Orthodontics Queens</strong></a>, our experienced orthodontists provide comprehensive orthodontic treatment for patients of all ages. We specialize in advanced alignment options to gradually correct bite issues and straighten teeth beautifully.</p>
+                <p>Our services include <a href="https://www.google.com/maps?cid=17792659064660387789" target="_blank"><strong>adult orthodontics</strong></a>, pediatric orthodontics, and customized treatment plans designed to improve dental health, enhance smiles, and deliver precise, effective results.</p>
+                <p>Combining expert care with advanced orthodontic technology, we offer reliable, comfortable, and affordable braces solutions tailored to each patient's unique needs. Visit us at our Elmhurst office today!</p>
+            </div>
+            <div class="about-images">
+                <img src="https://www.mydowntownbraces.com/wp-content/uploads/bb-plugin/cache/PATIENT-CENTERED-1-landscape-1a376b06a0677eaabada8a74e9003c52-q4ia18yvgt25.jpg" alt="Orthodontist office clinic" class="about-image">
+                <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&h=400&fit=crop" alt="Braces treatment smile" class="about-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2 class="section-title">Orthodontic Services</h2>
+        <p class="section-subtitle">Tailored Braces & Alignment Solutions</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Metal & Ceramic Braces</h3>
+                <p>Traditional metal braces are highly reliable for complex alignments, while ceramic options provide a discreet, natural look that blends smoothly with your teeth.</p>
+            </div>
+            <div class="service-card">
+                <h3>Clear & Invisible Braces</h3>
+                <p>Achieve a perfect smile without the metal look. Our advanced clear aligners and invisible solutions straighten your teeth comfortably and completely unnoticed.</p>
+            </div>
+            <div class="service-card">
+                <h3>Pediatric Orthodontics</h3>
+                <p>Early checkups help guide jaw growth and create adequate space for incoming permanent teeth, avoiding complicated procedures later in your child's life.</p>
+            </div>
+            <div class="service-card">
+                <h3>Adult Orthodontics</h3>
+                <p>It's never too late to enhance your smile. We provide highly flexible, customized, and comfortable adult alignment options suited to your professional lifestyle.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Blog Section -->
+    <section id="blog">
+        <h2 class="section-title">Patient Resources & Guides</h2>
+        <p class="section-subtitle">Comprehensive Insights on Orthodontic Treatment</p>
+        <div class="blog-grid">
+            <article class="blog-article">
+                <h3>Choosing the Right Braces: Metal vs. Clear Ceramic vs. Invisible Aligners</h3>
+                <p>When looking for the <strong>best orthodontist near me</strong>, one of the most critical decisions you will face is selecting the style of braces that fits your specific alignment needs and daily lifestyle. At <a href="https://www.mydowntownbrace.com" target="_blank">Braces Orthodontics Queens</a>, we understand that every dental profile requires a distinctive roadmap to success. Traditional metal braces remain the golden standard for structural corrections. Composed of high-grade stainless steel, modern metal brackets are smaller, smoother, and much more comfortable than their historical predecessors, making them highly effective for severe bite corrections and intricate tooth movements.</p>
+                <p>For individuals who want structural efficacy without high visual contrast, clear ceramic braces are an outstanding alternative. These brackets are crafted from translucent polycrystalline ceramic material that seamlessly mirrors the natural pigmentation of your tooth enamel. While ceramic brackets provide beautiful, near-invisible functionality, they demand careful dietary maintenance to avoid staining along the auxiliary ties. If absolute discretion is your goal, clear or invisible aligners present a cutting-edge approach. These removable medical-grade trays allow you to eat, brush, and floss normally while gradually guiding your smile into ideal placement without any fixed hardware. Consulting with a certified professional in Elmhurst, NY will ensure you discover the exact system suited for your ultimate results.</p>
+            </article>
+
+            <article class="blog-article">
+                <h3>The Importance of Early Pediatric Orthodontics: Guidance for Parents</h3>
+                <p>Many parents frequently wonder about the optimal timeline to seek expert <strong>orthodontic services</strong> for their children. The American Association of Orthodontists recommends a child's initial orthodontic evaluation occur around the age of seven. At this developmental milestone, the first permanent molars have erupted, establishing the foundational posterior bite relationship. Early diagnostic screening allows specialized practitioners to evaluate structural jaw alignment, spot subtle eruptive anomalies, and address emerging space deficiencies before they escalate into painful, complex orthodontic problems down the road.</p>
+                <p>Pediatric orthodontics, or phase-one interceptive therapy, does not always imply immediate braces. Instead, it focuses on managing active skeletal development. For instance, customized palatal expanders can widen a constricted upper jaw to eliminate severe crossbites or create adequate pathways for crowded adult teeth. Timely intervention ensures that subsequent corrective phases are noticeably shorter, significantly less invasive, and much more cost-effective. Investing in structural guidance during a child's active growth cycles guarantees a stable, healthy path for their lifelong dental wellness.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- FAQ Section (3 Clickable Items) -->
+    <section id="faq">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Your Questions Answered</p>
+        <div class="faq-container">
+            
+            <!-- FAQ 1 -->
+            <div class="faq-item">
+                <div class="faq-question">Where is your office located and what are your hours?</div>
+                <div class="faq-answer">
+                    <p>Our office is conveniently located at <strong>40-10 82nd St, 2nd floor, Elmhurst, NY 11373</strong>. Our business hours are:<br><br>
+                    <strong>Monday, Wednesday to Friday:</strong> 09:00 AM - 05:30 PM<br>
+                    <strong>Tuesday, Saturday & Sunday:</strong> Closed.</p>
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="faq-item">
+                <div class="faq-question">What payment methods do you accept?</div>
+                <div class="faq-answer">
+                    <p>We work to make orthodontic care highly accessible and affordable for all our patients. Currently, we accept <strong>Cash</strong> and <strong>Credit Cards (CC)</strong> for all standard consultations or customized treatment plans.</p>
+                </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="faq-item">
+                <div class="faq-question">At what age should my child first see an orthodontist?</div>
+                <div class="faq-answer">
+                    <p>The American Association of Orthodontists recommends that children have their first orthodontic evaluation by the age of <strong>7 years old</strong>. Early screening allows our experts to monitor jaw growth and detect potential bite issues before they become complex, saving both time and money in the future.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Location Map Embed -->
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2522.8458849848394!2d-73.88404899999999!3d40.74680000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25fcadf2b8e2f%3A0xf6ec392656b767cd!2sBraces%20Orthodontics%20Queens!5e1!3m2!1sen!2s!4v1783307966327!5m2!1sen!2s" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><strong>Phone:</strong> 347-321-9599</p>
+                <p><strong>Address:</strong> 40-10 82nd St, 2nd floor, Elmhurst, NY 11373</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="https://www.mydowntownbrace.com" target="_blank">Official Website</a>
+                <a href="https://www.google.com/maps?cid=17792659064660387789" target="_blank">Find Us on Google Maps</a>
+            </div>
+            <div class="footer-section">
+                <h3>Our Hours</h3>
+                <p>Mon, Wed-Fri: 9:00 AM - 5:30 PM</p>
+                <p>Tue, Sat, Sun: Closed</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Braces Orthodontics Queens. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- JavaScript for FAQ Accordion -->
+    <script>
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const isActive = question.classList.contains('active');
+                
+                // Close all other open answers
+                document.querySelectorAll('.faq-question').forEach(q => q.classList.remove('active'));
+                document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('active'));
+                
+                // If it wasn't active, open the clicked one
+                if (!isActive) {
+                    question.classList.add('active');
+                    answer.classList.add('active');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
